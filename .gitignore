@@ -1,0 +1,4 @@
+test/
+bin/
+.cache/
+compile_commands.json
